@@ -1,0 +1,27 @@
+# 二进制产物
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+web/web/
+
+# 运行时数据（服务启动时自动重建：代码库/交易日缓存）
+web/data/database/*.db
+web/data/database/*.db-*
+*.sqlite
+*.sqlite3
+
+# 日志
+*.log
+logs/
+
+# 编辑器/系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Go
+vendor/
+coverage.out
